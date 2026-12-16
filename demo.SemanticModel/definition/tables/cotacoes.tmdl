@@ -1,0 +1,58 @@
+table cotacoes
+	lineageTag: 8ba124e1-07c1-41c5-a656-3fb7c8ac5942
+
+	column Moeda
+		dataType: string
+		lineageTag: b2712801-4f1f-461e-9a3e-0f640dd2f74b
+		summarizeBy: none
+		sourceColumn: Moeda
+
+		annotation SummarizationSetBy = Automatic
+
+	column DataHora
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: 32669e15-8fda-4294-9c22-5630c9b3c0c2
+		summarizeBy: none
+		sourceColumn: DataHora
+
+		annotation SummarizationSetBy = Automatic
+
+	column Cotacao
+		dataType: double
+		lineageTag: 1efedaba-4f4d-4186-b8c9-117543a8f199
+		summarizeBy: average
+		sourceColumn: Cotacao
+
+		annotation SummarizationSetBy = User
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column TipoBoletim
+		dataType: string
+		lineageTag: bb5fea5f-d5d1-4a39-b64f-028101c30549
+		summarizeBy: none
+		sourceColumn: TipoBoletim
+
+		annotation SummarizationSetBy = Automatic
+
+	column Data
+		dataType: dateTime
+		formatString: Short Date
+		lineageTag: 0828abfe-8e69-4d73-b073-d42dc0932bf8
+		summarizeBy: none
+		sourceColumn: Data
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	partition cotacoes = m
+		mode: import
+		queryGroup: Fatos
+		source =
+				let
+				    Fonte = getCotacoes(data_inicial, data_final)
+				in
+				    Fonte
+

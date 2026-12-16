@@ -1,0 +1,87 @@
+{
+  "version": "1.1.0",
+  "diagrams": [
+    {
+      "ordinal": 0,
+      "scrollPosition": {
+        "x": 0,
+        "y": 0
+      },
+      "nodes": [
+        {
+          "location": {
+            "x": 848.38305001469359,
+            "y": 0
+          },
+          "nodeIndex": "calendario",
+          "nodeLineageTag": "3b287fcf-7ce8-469e-8cf6-19eeb820893d",
+          "size": {
+            "height": 176,
+            "width": 234
+          },
+          "zIndex": 4
+        },
+        {
+          "location": {
+            "x": 848.38305001469348,
+            "y": 472
+          },
+          "nodeIndex": "cotacoes",
+          "nodeLineageTag": "8ba124e1-07c1-41c5-a656-3fb7c8ac5942",
+          "size": {
+            "height": 200,
+            "width": 234
+          },
+          "zIndex": 2
+        },
+        {
+          "location": {
+            "x": 49.201561193185057,
+            "y": 496
+          },
+          "nodeIndex": "moedas",
+          "nodeLineageTag": "f58f9988-64a5-43e1-83a9-603379becc1c",
+          "size": {
+            "height": 152,
+            "width": 234
+          },
+          "zIndex": 1
+        },
+        {
+          "location": {
+            "x": 50,
+            "y": 0
+          },
+          "nodeIndex": "transacoes",
+          "nodeLineageTag": "0db3647c-7328-49f8-8e3f-f9d4949fc1db",
+          "size": {
+            "height": 176,
+            "width": 234
+          },
+          "zIndex": 3
+        },
+        {
+          "location": {
+            "x": 1083.1814888215085,
+            "y": 284
+          },
+          "nodeIndex": "data_final",
+          "nodeLineageTag": "cc331328-b364-4cba-9a8b-c8e72b3398c8",
+          "size": {
+            "height": 104,
+            "width": 234
+          },
+          "zIndex": 5
+        }
+      ],
+      "name": "Todas as tabelas",
+      "zoomValue": 100,
+      "pinKeyFieldsToTop": false,
+      "showExtraHeaderInfo": false,
+      "hideKeyFieldsWhenCollapsed": false,
+      "tablesLocked": false
+    }
+  ],
+  "selectedDiagram": "Todas as tabelas",
+  "defaultDiagram": "Todas as tabelas"
+}

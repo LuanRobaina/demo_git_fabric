@@ -1,0 +1,16 @@
+relationship AutoDetected_62f8f4b7-1e71-4a1b-bd3d-e63934c8150d
+	fromColumn: transacoes.Moeda
+	toColumn: moedas.Moeda
+
+relationship AutoDetected_1814e02d-4009-40b1-8999-48458673ccf7
+	fromColumn: cotacoes.Moeda
+	toColumn: moedas.Moeda
+
+relationship 498eedb7-580c-46be-9524-e87379225b81
+	fromColumn: cotacoes.Data
+	toColumn: calendario.Data
+
+relationship 45e42c3f-f873-e59b-a3d9-d9ad61fea334
+	fromColumn: transacoes.Data
+	toColumn: calendario.Data
+
